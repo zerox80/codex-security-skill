@@ -1,3 +1,0 @@
-interface:
-  display_name: "Security Review P0 P1"
-  short_description: "Review repositories for P0/P1 security issues"
