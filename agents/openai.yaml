@@ -1,0 +1,4 @@
+interface:
+  display_name: "Security-Review für das ganze Repo"
+  short_description: "15 serielle Reviews und 3 Prüfungen je P0/P1-Fund"
+  default_prompt: "Prüfe mit $repo-security-review das gesamte Repository auf P0/P1, validiere jeden Fund dreifach und speichere den Bericht unter .codex/security/."
